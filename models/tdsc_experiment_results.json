@@ -1,0 +1,63 @@
+{
+  "RQ2_Overall": {
+    "Static_Prior_Only": {
+      "Acc": 0.9127,
+      "Prec": 0.6885,
+      "Rec": 0.7534,
+      "F1": 0.7195,
+      "AUC": 0.9473,
+      "FPR": 0.0595
+    },
+    "Unsupervised_IsolationForest": {
+      "Acc": 0.9757,
+      "Prec": 0.8593,
+      "Rec": 1.0,
+      "F1": 0.9244,
+      "AUC": 0.9998,
+      "FPR": 0.0286
+    },
+    "Sequence_Transformer": {
+      "Acc": 0.9393,
+      "Prec": 0.9962,
+      "Rec": 0.5942,
+      "F1": 0.7444,
+      "AUC": 0.9436,
+      "FPR": 0.0004
+    },
+    "Supervised_XGBoost": {
+      "Acc": 0.995,
+      "Prec": 0.9843,
+      "Rec": 0.9821,
+      "F1": 0.9832,
+      "AUC": 0.9998,
+      "FPR": 0.0027
+    },
+    "Full_Hybrid_Ensemble": {
+      "Acc": 0.9947,
+      "Prec": 0.9864,
+      "Rec": 0.9776,
+      "F1": 0.982,
+      "AUC": 0.9998,
+      "FPR": 0.0023
+    }
+  },
+  "RQ2_Withheld_Family_Recall": {
+    "Supervised_Only": 0.977,
+    "Full_Ensemble": 0.977
+  },
+  "RQ3_Inference_Latency_us": 5.0,
+  "RQ4_Feature_Importances": {
+    "post_reset_write": 0.1761,
+    "unreset_globals": 0.1637,
+    "s_static": 0.1164,
+    "header_bytes": 0.1103,
+    "bailout_in_parse": 0.0943,
+    "alloc_rate": 0.0827,
+    "prev_req_bailout": 0.0794,
+    "bailout_count": 0.0761,
+    "upload_progress": 0.041,
+    "multipart_parts": 0.0289,
+    "mem_ratio": 0.0285,
+    "worker_reuse_seq": 0.0026
+  }
+}
